@@ -1,28 +1,29 @@
+import Image from "next/image";
 import Link from "next/link";
 import { promotionalBanner } from "@/data/homepage";
-import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 
 export function PromotionalBanner() {
   return (
-    <section className="py-12 md:py-16">
-      <Container>
-        <div className="relative overflow-hidden rounded-xl shadow-md">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-purple-900" />
-          <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-white/5" />
-          <div className="absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-white/5" />
-          <div className="absolute right-1/4 top-1/2 h-32 w-32 -translate-y-1/2 rotate-45 bg-accent/10" />
-          <div className="relative flex flex-col items-start justify-center p-8 md:p-12 lg:p-16">
-            <h2 className="text-2xl font-semibold tracking-tight text-white md:text-3xl lg:text-4xl">
-              {promotionalBanner.title}
-            </h2>
-            <p className="mt-4 max-w-xl text-white/85 leading-relaxed">{promotionalBanner.description}</p>
-            <Button asChild size="lg" variant="accent" className="mt-8">
-              <Link href={promotionalBanner.buttonLink}>{promotionalBanner.buttonText}</Link>
-            </Button>
-          </div>
+    <section className="relative min-h-[420px] overflow-hidden md:min-h-[520px]">
+      <Image
+        src={promotionalBanner.image}
+        alt={promotionalBanner.title}
+        fill
+        className="object-cover"
+        sizes="100vw"
+      />
+      <div className="absolute inset-0 bg-charcoal/50" />
+      <div className="relative mx-auto flex min-h-[420px] max-w-[1440px] items-end px-4 py-14 sm:px-6 md:min-h-[520px] md:py-20 lg:px-8">
+        <div className="max-w-xl text-bone">
+          <p className="text-[11px] uppercase tracking-[0.24em] text-bone/70">Travel edit</p>
+          <h2 className="font-display mt-3 text-3xl tracking-tight md:text-5xl">{promotionalBanner.title}</h2>
+          <p className="mt-4 max-w-md text-bone/85 leading-relaxed">{promotionalBanner.description}</p>
+          <Button asChild size="lg" className="mt-8 rounded-none bg-bone text-charcoal hover:bg-white">
+            <Link href={promotionalBanner.buttonLink}>{promotionalBanner.buttonText}</Link>
+          </Button>
         </div>
-      </Container>
+      </div>
     </section>
   );
 }

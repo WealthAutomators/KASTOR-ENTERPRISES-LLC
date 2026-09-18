@@ -1,20 +1,24 @@
-# AAM Partners LLC
+# KASTOR ENTERPRISES LLC
 
-A production-quality, reusable ecommerce storefront template built with Next.js App Router, TypeScript, and Tailwind CSS.
+Contemporary industrial / modern utility retail storefront for KASTOR ENTERPRISES LLC.
 
-This is the master template for AAM Partners LLC — a general marketplace selling electronics, home essentials, beauty, toys, pet supplies, and more. Duplicate this repository and swap brand assets, colors, and data to launch new stores without rewriting components.
+Built on a reusable Next.js ecommerce engine. Brand, catalog, imagery, and visual design are specific to KASTOR.
+
+## Contact
+
+Email: kastorventuresllc@gmail.com
 
 ## Tech Stack
 
-- **Next.js 15** (App Router)
-- **TypeScript**
-- **Tailwind CSS v4**
-- **shadcn/ui** (Radix primitives)
-- **Lucide Icons**
-- **Framer Motion** (subtle animations)
-- **Embla Carousel**
-- **React Context** (cart, wishlist, recently viewed)
-- **localStorage** persistence (no backend)
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS v4
+- shadcn/ui (Radix primitives)
+- Lucide Icons
+- Framer Motion
+- Embla Carousel
+- React Context (cart, wishlist, recently viewed)
+- localStorage persistence (no backend)
 
 ## Getting Started
 
@@ -30,13 +34,11 @@ npm run build   # Production build
 npm run start   # Start production server
 ```
 
-## Customizing for a New Store
+## Store content
 
-To rebrand this template for a new store, edit **only** these files:
-
-| What to change | Where |
+| What | Where |
 |---|---|
-| Company name, contact, social | `data/company.ts` |
+| Company name and email | `data/company.ts` |
 | Brand colors | `styles/theme.ts` + `app/globals.css` |
 | Navigation & footer links | `data/navigation.ts` |
 | Categories | `data/categories.ts` |
@@ -49,52 +51,24 @@ To rebrand this template for a new store, edit **only** these files:
 | Category images | `public/categories/` |
 | Product images | `public/products/` |
 
-Regenerate placeholder SVGs after changing products:
-
-```bash
-node scripts/generate-images.mjs
-```
-
-## Project Structure
-
-```
-app/                  # Next.js pages (App Router)
-components/
-  navbar/             # Sticky navigation with search
-  footer/             # Four-column footer
-  homepage/           # Homepage sections
-  product/            # Product cards, gallery, quick view
-  cart/               # Cart page
-  checkout/           # Checkout flow
-  shop/               # Shop with filters
-  ui/                 # Reusable UI primitives
-data/                 # All store content (JSON-like TS files)
-lib/                  # Utilities and constants
-hooks/                # Custom React hooks
-context/              # Cart, wishlist, recently viewed
-public/               # Static assets
-styles/               # Theme color tokens
-types/                # TypeScript interfaces
-```
-
 ## Features
 
-- Full homepage with 12 sections (hero, categories, deals, best sellers, etc.)
+- Editorial homepage with mixed layouts
 - Working cart with add/remove/quantity and localStorage persistence
 - Working wishlist with localStorage persistence
 - Live search filtering in navbar and shop page
 - Quick view modal on product cards
-- Product detail page with gallery, accordion, related products
+- Product detail page with gallery, related products, recently viewed
 - Shop page with sidebar filters, sorting, and pagination
-- Checkout with order summary and payment form
+- Demo checkout and demo account
 - Fully responsive (mobile, tablet, desktop)
-- 26 products across 6 categories
 
 ## Checkout
 
-Use coupon code `SAVE10` on the cart page for a 10% discount.
+Use coupon code `SAVE10` on the cart page for a 10% discount. Checkout remains a demonstration flow.
 
-## Brand Colors
+## Brand colors
 
-- **Primary:** Royal Purple `#7C3AED`
-- **Accent:** Amber `#F59E0B`
+- **Primary / charcoal:** `#1C1B19`
+- **Accent / muted rust:** `#9A5A3C`
+- **Background / warm off-white:** `#F4F1EB`

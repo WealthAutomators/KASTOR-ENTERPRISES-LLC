@@ -67,7 +67,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
             <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
               {product.category}
             </p>
-            <h1 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl lg:text-4xl">
+            <h1 className="mt-2 font-display text-2xl font-semibold tracking-tight md:text-3xl lg:text-4xl">
               {product.name}
             </h1>
 
@@ -94,7 +94,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
               <span className="text-sm text-muted-foreground">
                 {product.stock > 0 ? (
                   <span className="flex items-center gap-1.5">
-                    <span className="h-2 w-2 rounded-full bg-primary" />
+                    <span className="h-2 w-2 rounded-full bg-olive" />
                     {product.stock} in stock
                   </span>
                 ) : (
@@ -174,7 +174,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
           <section>
             <h2 className="text-xl font-semibold md:text-2xl">Specifications</h2>
-            <dl className="mt-4 max-w-lg divide-y divide-border rounded-lg border border-border">
+            <dl className="mt-4 max-w-lg divide-y divide-border border border-border">
               {Object.entries(product.specifications).map(([key, value]) => (
                 <div key={key} className="flex justify-between px-4 py-3 text-sm">
                   <dt className="text-muted-foreground">{key}</dt>
@@ -185,10 +185,10 @@ export function ProductDetail({ product }: ProductDetailProps) {
           </section>
 
           <div className="grid gap-6 sm:grid-cols-2">
-            <section className="rounded-lg border border-border bg-muted/20 p-6">
+            <section className="border border-border bg-card p-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
-                  <Truck className="h-5 w-5 text-primary" />
+                <div className="flex h-10 w-10 items-center justify-center border border-border bg-muted">
+                  <Truck className="h-5 w-5 text-accent" />
                 </div>
                 <h2 className="text-lg font-semibold">Shipping Information</h2>
               </div>
@@ -199,10 +199,10 @@ export function ProductDetail({ product }: ProductDetailProps) {
               </p>
             </section>
 
-            <section className="rounded-lg border border-border bg-muted/20 p-6">
+            <section className="border border-border bg-card p-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
-                  <RotateCcw className="h-5 w-5 text-primary" />
+                <div className="flex h-10 w-10 items-center justify-center border border-border bg-muted">
+                  <RotateCcw className="h-5 w-5 text-accent" />
                 </div>
                 <h2 className="text-lg font-semibold">Returns Information</h2>
               </div>

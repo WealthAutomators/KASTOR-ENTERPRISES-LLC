@@ -1,22 +1,9 @@
 export const company = {
-  name: "AAM Partners LLC",
-  tagline: "Everything You Need. Delivered with Confidence.",
+  name: "KASTOR ENTERPRISES LLC",
+  shortName: "KASTOR",
+  tagline: "Modern utility, elevated.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace.",
-  email: "aampartnersllc1@gmail.com",
-  address: {
-    street: "717 S Military Hwy",
-    city: "Virginia Beach",
-    state: "VA",
-    zip: "23464",
-    country: "United States",
-  },
-  social: {
-    instagram: "https://instagram.com/aampartnersllc",
-    facebook: "https://facebook.com/aampartnersllc",
-    twitter: "https://twitter.com/aampartnersllc",
-    pinterest: "https://pinterest.com/aampartnersllc",
-  },
-  hours: "Mon–Fri: 9am–6pm EST",
-  copyright: `© ${new Date().getFullYear()} AAM Partners LLC. All rights reserved.`,
+    "KASTOR ENTERPRISES LLC curates useful, durable, thoughtfully designed products for contemporary everyday life — home, workspace, travel, and the tools that keep things in order.",
+  email: "kastorventuresllc@gmail.com",
+  copyright: `© ${new Date().getFullYear()} KASTOR ENTERPRISES LLC. All rights reserved.`,
 };

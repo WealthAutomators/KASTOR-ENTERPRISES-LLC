@@ -19,9 +19,9 @@ export function BestSellers() {
       : bestsellers.filter((p) => p.categorySlug === activeTab).slice(0, 4);
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="border-b border-border bg-card py-14 md:py-20">
       <Container>
-        <SectionHeading title="Best Sellers" viewMoreLink="/best-sellers" />
+        <SectionHeading title="Best sellers" viewMoreLink="/best-sellers" viewMoreText="View all" />
 
         <div className="mb-8 flex flex-wrap gap-2">
           {bestSellerTabs.map((tab) => (
@@ -29,10 +29,10 @@ export function BestSellers() {
               key={tab.slug}
               onClick={() => setActiveTab(tab.slug)}
               className={cn(
-                "rounded-full px-5 py-2 text-sm font-medium transition-colors",
+                "rounded-none border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors",
                 activeTab === tab.slug
-                  ? "bg-primary text-white"
-                  : "bg-muted text-muted-foreground hover:text-foreground"
+                  ? "border-charcoal bg-charcoal text-bone"
+                  : "border-border bg-transparent text-muted-foreground hover:border-charcoal hover:text-foreground"
               )}
             >
               {tab.label}
